@@ -51,7 +51,7 @@ trait ReferenceResolverTrait {
      * @param bool $found Set to **true** if the reference was found or **false** otherwise.
      * @return mixed Returns the value at the reference.
      */
-    private function resolveReference($ref, $context, $root, bool &$found = null) {
+    private function resolveReference($ref, $context, $root, ?bool &$found = null) {
         $found = true;
 
         if ($ref === '') {
