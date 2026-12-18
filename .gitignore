@@ -3,3 +3,4 @@ composer.lock
 infection.log
 .idea
 .phpunit.result.cache
+.phpunit.cache/

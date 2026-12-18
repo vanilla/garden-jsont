@@ -21,8 +21,8 @@ class BasicTransformsTest extends TestCase {
      * @param array $spec The spec to test.
      * @param array $expected The expected result.
      *
-     * @dataProvider provideTransformTests
      */
+    #[\PHPUnit\Framework\Attributes\DataProvider('provideTransformTests')]
     public function testTransform(array $spec, array $expected) {
         $json = [
             'bar' => 'foo',
@@ -47,7 +47,7 @@ class BasicTransformsTest extends TestCase {
      *
      * @return array Returns a data provider array.
      */
-    public function provideTransformTests(): array {
+    public static function provideTransformTests(): array {
         $r = [
             'basic' => [['foo' => '/bar'], ['foo' => 'foo']],
             'basic ref' => [['foo' => 'nested/bar'], ['foo' => 'foo']],
